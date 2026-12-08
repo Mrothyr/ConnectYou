@@ -28,7 +28,10 @@ jobs:
         uses: actions/checkout@v5
         with:
           repository: Mrothyr/forma
-          path: ../forma
+          path: forma
+
+      - name: Symlink Forma for composite build
+        run: ln -s "$GITHUB_WORKSPACE/forma" ../forma
 
       - name: Setup JDK 17
         uses: actions/setup-java@v5
