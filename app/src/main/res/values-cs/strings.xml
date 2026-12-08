@@ -142,7 +142,7 @@
     <string name="select_custom_ringtone">Nastavit vlastní vyzvánění</string>
     <string name="change_ringtone">Změnit vyzvánění</string>
     <string name="block_numbers">Zablokovat čísla</string>
-    <string name="blocking_number_is_not_supported">Blokování čísla není podporováno, aplikace Connect You není výchozí aplikací telefonu/SMS</string>
+    <string name="blocking_number_is_not_supported">Blokování čísla není podporováno, aplikace Hermes není výchozí aplikací telefonu/SMS</string>
     <string name="unblock_number">Odblokovat číslo</string>
     <string name="search_contacts">Hledat kontakty</string>
     <string name="start_a_new_conversation">Začít novou konverzaci</string>
@@ -156,5 +156,5 @@
     <string name="enabled_tabs">Povolené karty</string>
     <string name="failed_send_sms">Doručení SMS se nezdařilo. Chcete ji odeslat znovu?</string>
     <string name="resend">Odeslat znovu</string>
-    <string name="set_default_sms_app">Nastavte si Connect You jako výchozí aplikaci pro SMS ve svém nastavení Androidu! V nejnovějších verzích Androidu musíte aplikaci povolit omezená oprávnění, aby to bylo možné.</string>
+    <string name="set_default_sms_app">Nastavte si Hermes jako výchozí aplikaci pro SMS ve svém nastavení Androidu! V nejnovějších verzích Androidu musíte aplikaci povolit omezená oprávnění, aby to bylo možné.</string>
 </resources>

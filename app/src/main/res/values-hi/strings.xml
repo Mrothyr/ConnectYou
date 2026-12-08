@@ -139,7 +139,7 @@
     <string name="select_custom_ringtone">तदनुकूल रिंगटोन चुनें</string>
     <string name="recent_calls">हालिया कॉल</string>
     <string name="block_numbers">नंबरों को ब्लॉक करें</string>
-    <string name="blocking_number_is_not_supported">नंबर ब्लॉक करना समर्थित नहीं है, Connect You तयशुदा SMS/फोन ऐप नहीं है</string>
+    <string name="blocking_number_is_not_supported">नंबर ब्लॉक करना समर्थित नहीं है, Hermes तयशुदा SMS/फोन ऐप नहीं है</string>
     <string name="number_blocked">नंबर ब्लॉक किया गया</string>
     <string name="block_number">नंबर ब्लॉक करें</string>
     <string name="unblock_number">नंबर अनब्लॉक करें</string>

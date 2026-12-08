@@ -125,7 +125,7 @@
     <string name="cant_respond">Non posso rispondere</string>
     <string name="failed_send_sms">La consegna dell\'SMS non è riuscita. Vuoi mandarlo di nuovo?</string>
     <string name="resend">Reinviare</string>
-    <string name="set_default_sms_app">Imposta Connect You come app SMS predefinita nelle impostazioni di Android! Sulle versioni recenti di Android, per farlo, devi consentire le Impostazioni limitate.</string>
+    <string name="set_default_sms_app">Imposta Hermes come app SMS predefinita nelle impostazioni di Android! Sulle versioni recenti di Android, per farlo, devi consentire le Impostazioni limitate.</string>
     <string name="in_progress">In corso</string>
     <string name="ringing">Sta suonando…</string>
     <string name="disconnecting">Disconnessione…</string>
@@ -151,7 +151,7 @@
     <string name="change_ringtone">Cambiare suoneria</string>
     <string name="recent_calls">Chiamate recenti</string>
     <string name="block_numbers">Bloccare numeri</string>
-    <string name="blocking_number_is_not_supported">Blocco numeri non supportato: Connect You non è l\'applicazione predefinita per chiamate/SMS</string>
+    <string name="blocking_number_is_not_supported">Blocco numeri non supportato: Hermes non è l\'applicazione predefinita per chiamate/SMS</string>
     <string name="number_blocked">Numero bloccato</string>
     <string name="block_number">Bloccare numero</string>
     <string name="unblock_number">Sbloccare numero</string>

@@ -109,7 +109,7 @@
     <string name="change_ringtone">Mainīt zvanīšanas skaņu</string>
     <string name="recent_calls">Nesenie zvani</string>
     <string name="block_numbers">Liegt numurus</string>
-    <string name="blocking_number_is_not_supported">Numuru liegšana netiek atbalstīta, Connect You nav noklusējuma īsziņu/tālruņa lietotne</string>
+    <string name="blocking_number_is_not_supported">Numuru liegšana netiek atbalstīta, Hermes nav noklusējuma īsziņu/tālruņa lietotne</string>
     <string name="number_blocked">Numurs liegts</string>
     <string name="block_number">Liegt numuru</string>
     <string name="unblock_number">Atcelt numura liegumu</string>

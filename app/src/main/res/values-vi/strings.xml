@@ -59,7 +59,7 @@
     <string name="name">Tên</string>
     <string name="select_custom_ringtone">Chọn nhạc chuông tùy chỉnh</string>
     <string name="block_numbers">Chặn số</string>
-    <string name="blocking_number_is_not_supported">Chặn số không được hỗ trợ, Connect You không phải là ứng dụng SMS/Điện thoại mặc định</string>
+    <string name="blocking_number_is_not_supported">Chặn số không được hỗ trợ, Hermes không phải là ứng dụng SMS/Điện thoại mặc định</string>
     <string name="number_blocked">Số bị chặn</string>
     <string name="block_number">Chặn số</string>
     <string name="unblock_number">Bỏ chặn số</string>

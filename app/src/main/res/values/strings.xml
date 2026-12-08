@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string translatable="false" name="app_name">Connect You</string>
+    <string translatable="false" name="app_name">Hermes</string>
     <!-- Actions -->
     <string name="search" tools:ignore="PrivateResource">Search</string>
     <string name="copied">Copied to clipboard</string>
@@ -94,7 +94,7 @@
     <string name="delete_message">Delete message</string>
     <string name="failed_send_sms">Delivering the SMS has failed. Would you like to re-send it?</string>
     <string name="resend">Resend</string>
-    <string name="set_default_sms_app">Please make Connect You your default SMS app in your Android settings! On recent Android versions, you must allow "Restricted Permissions" for the app to achieve that.</string>
+    <string name="set_default_sms_app">Please make Hermes your default SMS app in your Android settings! On recent Android versions, you must allow "Restricted Permissions" for the app to achieve that.</string>
     <!-- Dialer -->
     <string name="in_progress">In progress</string>
     <string name="ringing">Ringing…</string>
@@ -115,6 +115,7 @@
     <string name="start_tab">Start tab</string>
     <string name="enabled_tabs">Enabled tabs</string>
     <string name="theme">Theme</string>
+    <string name="theme_and_colors">Theme &amp; Colors</string>
     <string name="system">System</string>
     <string name="light">Light</string>
     <string name="dark">Dark</string>
@@ -164,7 +165,7 @@
     <string name="change_ringtone">Change ringtone</string>
     <string name="recent_calls">Recent calls</string>
     <string name="block_numbers">Block numbers</string>
-    <string name="blocking_number_is_not_supported">Blocking number is not supported, Connect You is not the default SMS/Phone app</string>
+    <string name="blocking_number_is_not_supported">Blocking number is not supported, Hermes is not the default SMS/Phone app</string>
     <string name="number_blocked">Number blocked</string>
     <string name="block_number">Block number</string>
     <string name="unblock_number">Unblock number</string>

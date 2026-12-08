@@ -7,7 +7,7 @@
     <string name="author">Müəllif</string>
     <string name="version">Versiya</string>
     <string name="translation">Tərcümə</string>
-    <string name="app_name">Connect You</string>
+    <string name="app_name">Hermes</string>
     <string name="search" tools:ignore="PrivateResource">Axtarış</string>
     <string name="copied">Buferə köçürüldü</string>
     <string name="delete_contact">Əlaqəni sil</string>
@@ -99,7 +99,7 @@
     <string name="change_ringtone">Zəng səsin dəyişdir</string>
     <string name="block_numbers">Nömrələri əngəllə</string>
     <string name="recent_calls">Son zənglər</string>
-    <string name="blocking_number_is_not_supported">Nömrə bloklanması dəstəklənmir, Connect You ilkin SMS/Telefon tətbiqi deyil</string>
+    <string name="blocking_number_is_not_supported">Nömrə bloklanması dəstəklənmir, Hermes ilkin SMS/Telefon tətbiqi deyil</string>
     <string name="block_number">Nömrəni əngəllə</string>
     <string name="unblock_number">Nömrə əngəlin sil</string>
     <string name="ringing">Zəng edilir…</string>

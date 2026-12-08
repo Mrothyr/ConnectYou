@@ -139,7 +139,7 @@
     <string name="change_ringtone">Изменить мелодию</string>
     <string name="number_blocked">Номер заблокирован</string>
     <string name="recent_calls">Недавние вызовы</string>
-    <string name="blocking_number_is_not_supported">Блокировка номеров недоступна. Установите Connect You в качестве приложения для SMS и вызовов</string>
+    <string name="blocking_number_is_not_supported">Блокировка номеров недоступна. Установите Hermes в качестве приложения для SMS и вызовов</string>
     <string name="select_custom_ringtone">Выбрать свою мелодию</string>
     <string name="block_numbers">Заблокировать номера</string>
     <string name="block_number">Заблокировать номер</string>
@@ -156,5 +156,5 @@
     <string name="enabled_tabs">Включить вкладки</string>
     <string name="failed_send_sms">Не удалось доставить SMS. Хотите отправить его ещё раз?</string>
     <string name="resend">Отправить</string>
-    <string name="set_default_sms_app">Пожалуйста, установите Connect You в качестве приложения для отправки SMS по умолчанию в настройках вашего Android! В последних версиях Android для этого необходимо разрешить приложению ограниченные права доступа.</string>
+    <string name="set_default_sms_app">Пожалуйста, установите Hermes в качестве приложения для отправки SMS по умолчанию в настройках вашего Android! В последних версиях Android для этого необходимо разрешить приложению ограниченные права доступа.</string>
 </resources>

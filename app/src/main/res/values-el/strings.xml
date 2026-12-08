@@ -153,5 +153,5 @@
     <string name="backup_naming_scheme_hint">%d: ημερομηνία, %t: ώρα, %s: πηγή (τοπική, συσκευή), απαιτείται πηγή και είτε ημερομηνία είτε ώρα</string>
     <string name="encrypt_backups">Κρυπτογράφηση αντιγράφων ασφαλείας ως zip</string>
     <string name="biometric_authentication_summary">Απαιτείται βιομετρικός έλεγχος (π.χ. δακτυλικό αποτύπωμα) πριν από την πρόσβαση στην εφαρμογή.</string>
-    <string name="blocking_number_is_not_supported">Δεν υποστηρίζεται αποκλεισμός αριθμού, το Connect You δεν είναι η προεπιλεγμένη εφαρμογή SMS/τηλεφώνου</string>
+    <string name="blocking_number_is_not_supported">Δεν υποστηρίζεται αποκλεισμός αριθμού, το Hermes δεν είναι η προεπιλεγμένη εφαρμογή SMS/τηλεφώνου</string>
 </resources>

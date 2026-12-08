@@ -8,7 +8,7 @@ plugins {
 }
 
 android {
-    namespace = "com.bnyro.contacts"
+    namespace = "net.meekorah.hermes"
     compileSdk = 36
 
     androidResources {
@@ -16,8 +16,8 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.bnyro.contacts"
-        minSdk = 23
+        applicationId = "net.meekorah.hermes"
+        minSdk = 31
         targetSdk = 35
         versionCode = 35
         versionName = "12.0"
@@ -56,9 +56,6 @@ android {
     buildFeatures {
         compose = true
     }
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.11"
-    }
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
@@ -67,7 +64,6 @@ android {
 }
 
 dependencies {
-    val compose_version: String by rootProject.extra
     // Core & Lifecycle
     implementation("androidx.core:core-ktx:1.17.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.9.4")
@@ -86,6 +82,10 @@ dependencies {
     implementation("com.github.nanihadesuka:LazyColumnScrollbar:2.2.0")
     implementation("androidx.navigation:navigation-compose:2.9.5")
     implementation("androidx.graphics:graphics-shapes:1.1.0")
+
+    // Forma design system
+    implementation("net.meekorah.forma:forma-theme:1.0.0")
+    implementation("net.meekorah.forma:forma-provider:1.0.0")
 
     // VCard
     implementation("com.googlecode.ez-vcard:ez-vcard:0.11.3")

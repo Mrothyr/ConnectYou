@@ -10,7 +10,7 @@
     <string name="author">Auteurs</string>
     <string name="version">Version</string>
     <string name="translation">Traduction</string>
-    <string name="app_name">Connect You</string>
+    <string name="app_name">Hermes</string>
     <string name="copied">Copié dans le presse-papier</string>
     <string name="delete_contact">Supprimer le contact</string>
     <string name="cancel">Annuler</string>
@@ -151,7 +151,7 @@
     <string name="key_pad">Clavier numérique</string>
     <string name="failed_send_sms">L\'envoi du message a échoué, réessayer ?</string>
     <string name="resend">Renvoyer</string>
-    <string name="set_default_sms_app">Veuillez définir Connect You comme application de SMS par défaut dans les paramètres Android ! Sur les versions d\'Android récentes, cette configuration s\'effectue dans les paramètres des accès spéciaux.</string>
+    <string name="set_default_sms_app">Veuillez définir Hermes comme application de SMS par défaut dans les paramètres Android ! Sur les versions d\'Android récentes, cette configuration s\'effectue dans les paramètres des accès spéciaux.</string>
     <string name="import_sms">Importer les SMS</string>
     <string name="export_sms">Exporter les SMS</string>
     <string name="enabled_tabs">Onglets actifs</string>

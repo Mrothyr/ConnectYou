@@ -134,7 +134,7 @@
     <string name="export_sms">Eksportuj SMS</string>
     <string name="biometric_authentication">Uwierzytelnianie biometryczne</string>
     <string name="biometric_authentication_summary">Wymagaj uwierzytelnienia biometrycznego (np. odcisku palca) przed uzyskaniem dostępu do aplikacji.</string>
-    <string name="blocking_number_is_not_supported">Blokowanie numeru nie jest obsługiwane. Connect You nie jest domyślną aplikacją SMS/Telefon</string>
+    <string name="blocking_number_is_not_supported">Blokowanie numeru nie jest obsługiwane. Hermes nie jest domyślną aplikacją SMS/Telefon</string>
     <string name="amoled">Amoled</string>
     <string name="calls">Połączenia</string>
     <string name="accept">Akceptuj</string>
@@ -156,5 +156,5 @@
     <string name="backup_naming_scheme_hint">%d: data, %t: czas, %s: źródło (lokalne, urządzenie), wymagane jest źródło i data lub godzina</string>
     <string name="failed_send_sms">Wysyłanie wiadomości SMS nie powiodło się. Czy chcesz ją wysłać ponownie?</string>
     <string name="resend">Wyślij ponownie</string>
-    <string name="set_default_sms_app">Proszę ustawić Connect You jako domyślną aplikację do obsługi wiadomości SMS w ustawieniach systemu Android! W najnowszych wersjach systemu Android należy w tym celu zezwolić na Ograniczone Uprawnienia dla aplikacji.</string>
+    <string name="set_default_sms_app">Proszę ustawić Hermes jako domyślną aplikację do obsługi wiadomości SMS w ustawieniach systemu Android! W najnowszych wersjach systemu Android należy w tym celu zezwolić na Ograniczone Uprawnienia dla aplikacji.</string>
 </resources>

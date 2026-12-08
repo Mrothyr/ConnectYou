@@ -13,5 +13,13 @@ dependencyResolutionManagement {
         maven("https://jitpack.io")
     }
 }
-rootProject.name = "Connect You"
+rootProject.name = "Hermes"
 include(":app")
+
+includeBuild("../forma") {
+    dependencySubstitution {
+        substitute(module("net.meekorah.forma:forma-core")).using(project(":forma-core"))
+        substitute(module("net.meekorah.forma:forma-theme")).using(project(":forma-theme"))
+        substitute(module("net.meekorah.forma:forma-provider")).using(project(":forma-provider"))
+    }
+}

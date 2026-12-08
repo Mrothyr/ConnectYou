@@ -118,7 +118,7 @@
     <string name="change_ringtone">Skift ringetone</string>
     <string name="recent_calls">Seneste opkald</string>
     <string name="block_numbers">Bloker numre</string>
-    <string name="blocking_number_is_not_supported">Blokering af numre understøttes ikke, da Connect You ikke er standardappen for SMS/Telefon</string>
+    <string name="blocking_number_is_not_supported">Blokering af numre understøttes ikke, da Hermes ikke er standardappen for SMS/Telefon</string>
     <string name="number_blocked">Nummer blokeret</string>
     <string name="block_number">Bloker nummer</string>
     <string name="search_contacts">Søg i kontakter</string>

@@ -119,7 +119,7 @@
     <string name="number_blocked">Numero estetty</string>
     <string name="block_number">Estä numero</string>
     <string name="unblock_number">Poista numeron esto</string>
-    <string name="blocking_number_is_not_supported">Numeron esto ei ole tuettu. Connect You ei ole oletusarvoinen tekstiviesti-/puhelinsovellus</string>
+    <string name="blocking_number_is_not_supported">Numeron esto ei ole tuettu. Hermes ei ole oletusarvoinen tekstiviesti-/puhelinsovellus</string>
     <string name="search_contacts">Etsi yhteystietoja</string>
     <string name="start_a_new_conversation">Aloita uusi keskustelu</string>
     <string name="accept">Hyväksy</string>

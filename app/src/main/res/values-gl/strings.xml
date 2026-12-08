@@ -140,7 +140,7 @@
     <string name="recent_calls">Chamadas recentes</string>
     <string name="block_numbers">Bloquear números</string>
     <string name="select_custom_ringtone">Elixe ton persoal</string>
-    <string name="blocking_number_is_not_supported">Non podemos bloquear números, Connect You non é a app de SMS/Teléfono por defecto</string>
+    <string name="blocking_number_is_not_supported">Non podemos bloquear números, Hermes non é a app de SMS/Teléfono por defecto</string>
     <string name="number_blocked">Número bloqueado</string>
     <string name="block_number">Bloquear número</string>
     <string name="unblock_number">Desbloquear número</string>
@@ -156,5 +156,5 @@
     <string name="enabled_tabs">Pestanas activas</string>
     <string name="failed_send_sms">Fallou a entrega do SMS. Queres volver a envialo?</string>
     <string name="resend">Volver enviar</string>
-    <string name="set_default_sms_app">Fai que Connect You sexa a aplicación por defecto para SMS nos axustes de Android! Nas versións recentes de Android tes que conceder Permisos Restrinxidos á app para acadalo.</string>
+    <string name="set_default_sms_app">Fai que Hermes sexa a aplicación por defecto para SMS nos axustes de Android! Nas versións recentes de Android tes que conceder Permisos Restrinxidos á app para acadalo.</string>
 </resources>

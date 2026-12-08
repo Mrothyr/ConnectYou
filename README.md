@@ -5,7 +5,7 @@
 <!-- ---------- Header ---------- -->
 <div align="center">
   <img width="200" height="200"src="fastlane/metadata/android/en-US/images/icon.png">
-  <h1>Connect You</h1>
+  <h1>Hermes</h1>
 <p>Privacy focused contacts and SMS messenger app built with MD3.</p>
 
 <!-- ---------- Badges ---------- -->
@@ -54,4 +54,4 @@
 
 ## License
 
-Connect You is licensed under the [**GNU General Public License**](https://www.gnu.org/licenses/gpl.html): You can use, study and share it as you want.
+Hermes is licensed under the [**GNU General Public License**](https://www.gnu.org/licenses/gpl.html): You can use, study and share it as you want.

@@ -22,7 +22,7 @@
     <string name="import_success">Importiert.</string>
     <string name="share">Teilen</string>
     <string name="export_success">Exportiert.</string>
-    <string name="app_name">Connect You</string>
+    <string name="app_name">Hermes</string>
     <string name="custom">Benutzerdefiniert</string>
     <string name="translation">Übersetzung</string>
     <string name="version">Version</string>
@@ -156,6 +156,6 @@
     <string name="backup_naming_scheme">Schema der Sicherungsbenennung</string>
     <string name="failed_send_sms">Die Zustellung der SMS ist fehlgeschlagen. Möchten Sie sie erneut senden?</string>
     <string name="resend">Erneut senden</string>
-    <string name="set_default_sms_app">Bitte legen Sie Connect You in Ihren Android-Einstellungen als Standard-SMS-App fest! Bei neueren Android-Versionen müssen Sie eingeschränkte Berechtigungen für die App zulassen.</string>
+    <string name="set_default_sms_app">Bitte legen Sie Hermes in Ihren Android-Einstellungen als Standard-SMS-App fest! Bei neueren Android-Versionen müssen Sie eingeschränkte Berechtigungen für die App zulassen.</string>
     <string name="enabled_tabs">Aktivierte Tabs</string>
 </resources>

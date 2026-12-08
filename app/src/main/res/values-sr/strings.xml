@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string translatable="false" name="app_name">Connect You</string>
+    <string translatable="false" name="app_name">Hermes</string>
     <!-- Actions -->
     <string name="search" tools:ignore="PrivateResource">Претрага</string>
     <string name="copied">Копирано у привремену меморију</string>
@@ -154,7 +154,7 @@
     <string name="change_ringtone">Промени мелодију звона</string>
     <string name="unblock_number">Деблокирај број</string>
     <string name="block_numbers">Блокирај бројеве</string>
-    <string name="blocking_number_is_not_supported">Блокирање бројева није подржано, Connect You није подразумевана апликација за SMS/телефон</string>
+    <string name="blocking_number_is_not_supported">Блокирање бројева није подржано, Hermes није подразумевана апликација за SMS/телефон</string>
     <string name="search_contacts">Претрага контаката</string>
     <string name="start_a_new_conversation">Започни нови разговор</string>
     <string name="favorite">Омиљено</string>
