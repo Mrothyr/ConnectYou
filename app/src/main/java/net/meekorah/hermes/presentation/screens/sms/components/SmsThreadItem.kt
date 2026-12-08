@@ -14,9 +14,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -32,7 +29,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Matrix
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
@@ -40,13 +36,11 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.graphics.shapes.CornerRounding
-import androidx.graphics.shapes.RoundedPolygon
+import net.meekorah.forma.component.FormaFrame
 import net.meekorah.hermes.R
 import net.meekorah.hermes.domain.model.ContactData
 import net.meekorah.hermes.domain.model.SmsThread
 import net.meekorah.hermes.presentation.components.shapes.BubbleShape
-import net.meekorah.hermes.presentation.components.shapes.RoundedPolygonShape
 import net.meekorah.hermes.presentation.features.ConfirmationDialog
 import net.meekorah.hermes.presentation.screens.sms.model.SmsModel
 import net.meekorah.hermes.ui.theme.LocalDarkTheme
@@ -80,18 +74,14 @@ fun SmsThreadItem(
         state = dismissState,
         backgroundContent = {},
         content = {
-            val shape = RoundedCornerShape(20.dp)
-
-            ElevatedCard(
+            FormaFrame(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clip(shape)
                     .combinedClickable(onClick = {
                         onClick.invoke(thread.address, thread.contactData)
                     }, onLongClick = {
                         onLongClick.invoke(thread)
-                    }),
-                shape = shape
+                    })
             ) {
                 Row(
                     modifier = Modifier.padding(

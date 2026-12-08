@@ -3,8 +3,6 @@ package net.meekorah.hermes.presentation.screens.sms
 import android.annotation.SuppressLint
 import android.content.Intent
 import android.provider.ContactsContract
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -15,19 +13,13 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.PersonAddAlt1
 import androidx.compose.material.icons.filled.Send
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.PlainTooltip
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TooltipBox
-import androidx.compose.material3.TooltipDefaults
-import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.rememberTooltipState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -39,9 +31,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import net.meekorah.forma.component.FormaMenuTopAppBar
+import net.meekorah.forma.component.FormaTopBarIconButton
 import net.meekorah.hermes.R
 import net.meekorah.hermes.domain.model.ContactData
-import net.meekorah.hermes.presentation.components.ClickableIcon
 import net.meekorah.hermes.presentation.components.ElevatedTextInputField
 import net.meekorah.hermes.presentation.features.ConfirmationDialog
 import net.meekorah.hermes.presentation.screens.contacts.model.ContactsModel
@@ -74,64 +67,26 @@ fun SmsThreadScreen(
 
     Scaffold(
         topBar = {
-            TopAppBar(
-                title = {
-                    val interactionSource = remember {
-                        MutableInteractionSource()
-                    }
-                    TooltipBox(
-                        tooltip = {
-                            PlainTooltip {
-                                Text(address)
-                            }
-                        },
-                        state = rememberTooltipState(),
-                        positionProvider = TooltipDefaults.rememberPlainTooltipPositionProvider()
-                    ) {
-                        Text(
-                            modifier = Modifier
-                                .clickable(interactionSource, null) {
-                                    if (contactData != null) {
-                                        // Open contact in system contacts app (Kallisto)
-                                        val lookupUri = ContactsContract.Contacts.getLookupUri(
-                                            context.contentResolver,
-                                            ContactsContract.Contacts.CONTENT_URI.buildUpon()
-                                                .appendPath(contactData.contactId.toString())
-                                                .build()
-                                        )
-                                        if (lookupUri != null) {
-                                            context.startActivity(
-                                                Intent(Intent.ACTION_VIEW, lookupUri)
-                                            )
-                                        }
-                                    }
-                                },
-                            text = contactData?.displayName ?: address
-                        )
-                    }
-                },
-                navigationIcon = {
-                    ClickableIcon(
-                        icon = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = R.string.okay
-                    ) {
-                        onClose.invoke()
-                    }
-                },
+            FormaMenuTopAppBar(
+                text = contactData?.displayName ?: address,
+                onBackClick = onClose,
                 actions = {
                     if (contactData == null) {
-                        ClickableIcon(icon = Icons.Default.PersonAddAlt1) {
-                            // Open system "add contact" with phone number pre-filled
-                            val intent = Intent(
-                                Intent.ACTION_INSERT,
-                                ContactsContract.Contacts.CONTENT_URI
-                            )
-                            intent.putExtra(
-                                ContactsContract.Intents.Insert.PHONE,
-                                address
-                            )
-                            context.startActivity(intent)
-                        }
+                        FormaTopBarIconButton(
+                            onClick = {
+                                val intent = Intent(
+                                    Intent.ACTION_INSERT,
+                                    ContactsContract.Contacts.CONTENT_URI
+                                )
+                                intent.putExtra(
+                                    ContactsContract.Intents.Insert.PHONE,
+                                    address
+                                )
+                                context.startActivity(intent)
+                            },
+                            icon = Icons.Default.PersonAddAlt1,
+                            contentDescription = null
+                        )
                     }
                 }
             )

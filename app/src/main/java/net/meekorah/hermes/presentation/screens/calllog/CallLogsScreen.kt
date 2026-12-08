@@ -36,7 +36,6 @@ import androidx.compose.material.icons.rounded.Block
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.FrontHand
 import androidx.compose.material.icons.rounded.Handshake
-import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
@@ -64,6 +63,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import net.meekorah.forma.component.FormaFrame
 import net.meekorah.hermes.R
 import net.meekorah.hermes.domain.model.CallLogEntry
 import net.meekorah.hermes.navigation.NavRoutes
@@ -152,19 +152,15 @@ fun CallLogsScreen(
                         var showCallDialog by remember {
                             mutableStateOf(false)
                         }
-                        val shape = RoundedCornerShape(20.dp)
-
-                        ElevatedCard(
+                        FormaFrame(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .clip(shape)
                                 .padding(horizontal = 10.dp, vertical = 5.dp)
                                 .combinedClickable(onClick = {
                                     if (callLog.phoneNumber.isNotBlank()) showCallDialog = true
                                 }, onLongClick = {
                                     selectedCallLog = callLog
-                                }),
-                            shape = shape
+                                })
                         ) {
                             Row(
                                 modifier = Modifier.padding(vertical = 10.dp, horizontal = 16.dp),

@@ -20,6 +20,8 @@ includeBuild("../forma") {
     dependencySubstitution {
         substitute(module("net.meekorah.forma:forma-core")).using(project(":forma-core"))
         substitute(module("net.meekorah.forma:forma-theme")).using(project(":forma-theme"))
+        substitute(module("net.meekorah.forma:forma-components")).using(project(":forma-components"))
+        substitute(module("net.meekorah.forma:forma-screens")).using(project(":forma-screens"))
         substitute(module("net.meekorah.forma:forma-provider")).using(project(":forma-provider"))
     }
 }

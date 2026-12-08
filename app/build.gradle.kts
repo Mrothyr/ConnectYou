@@ -85,6 +85,8 @@ dependencies {
 
     // Forma design system
     implementation("net.meekorah.forma:forma-theme:1.0.0")
+    implementation("net.meekorah.forma:forma-components:1.0.0")
+    implementation("net.meekorah.forma:forma-screens:1.0.0")
     implementation("net.meekorah.forma:forma-provider:1.0.0")
 
     // VCard
