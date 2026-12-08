@@ -9,7 +9,7 @@ plugins {
 
 android {
     namespace = "net.meekorah.hermes"
-    compileSdk = 36
+    compileSdk = 37
 
     androidResources {
         generateLocaleConfig = true
@@ -18,7 +18,7 @@ android {
     defaultConfig {
         applicationId = "net.meekorah.hermes"
         minSdk = 31
-        targetSdk = 35
+        targetSdk = 37
         versionCode = 35
         versionName = "12.0"
 
